@@ -1,0 +1,791 @@
+{
+  "schema": "tba-g2-native-source-publication-v1",
+  "upstream_revision": "5819380c2ffb0900219d700a382ee68c464ebb99",
+  "variant": "TBA G2 Native",
+  "files": [
+    {
+      "path": "core/.gitignore",
+      "bytes": 82,
+      "sha256": "f6b674a856b49aaa2fbe209d8d8709e3c2258895816c839386d28e195829b2af",
+      "upstream_sha256": "f6b674a856b49aaa2fbe209d8d8709e3c2258895816c839386d28e195829b2af",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/.gitlab-ci.yml",
+      "bytes": 7276,
+      "sha256": "89cc464e65340007f154d415886c68bc5beca9835d203b3666d59f5ac3f2cc49",
+      "upstream_sha256": "89cc464e65340007f154d415886c68bc5beca9835d203b3666d59f5ac3f2cc49",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/.travis.yml",
+      "bytes": 646,
+      "sha256": "e5c3c9170b72455d740ac72e2f98f10789fd50e647af988aeafb4912953eacd9",
+      "upstream_sha256": "e5c3c9170b72455d740ac72e2f98f10789fd50e647af988aeafb4912953eacd9",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/3ds/3ds_cache_utils.S",
+      "bytes": 805,
+      "sha256": "9aa7516c51e66bc760e14fd0995b06759f4601322387fc2b32c1d7c8652dd2b2",
+      "upstream_sha256": "9aa7516c51e66bc760e14fd0995b06759f4601322387fc2b32c1d7c8652dd2b2",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/3ds/3ds_utils.c",
+      "bytes": 1077,
+      "sha256": "9c1e517231775f4b6e0fb083872b9ab81f90100d2d96da9f0ac8ae8d446b2e35",
+      "upstream_sha256": "9c1e517231775f4b6e0fb083872b9ab81f90100d2d96da9f0ac8ae8d446b2e35",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/3ds/3ds_utils.h",
+      "bytes": 554,
+      "sha256": "c49324bb42a93fa8b6a484f11aea06436f554027cec6c80334dc23f13e4c4499",
+      "upstream_sha256": "c49324bb42a93fa8b6a484f11aea06436f554027cec6c80334dc23f13e4c4499",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/COPYING",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "upstream_sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/Makefile",
+      "bytes": 18667,
+      "sha256": "c66b80bea2f78728a19e244c00da21f34db2d82e3cbd1fd1ffb14a4de56ee523",
+      "upstream_sha256": "c66b80bea2f78728a19e244c00da21f34db2d82e3cbd1fd1ffb14a4de56ee523",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/Makefile.common",
+      "bytes": 1708,
+      "sha256": "7067a178f711de8fa3a8f39cf81753ab95c6332990be1b0693c074c38d5ea758",
+      "upstream_sha256": "7067a178f711de8fa3a8f39cf81753ab95c6332990be1b0693c074c38d5ea758",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/README.md",
+      "bytes": 2068,
+      "sha256": "1482caaf79458b5da1505490564efcaabf9c345ca5200702ae8219bef3ac88db",
+      "upstream_sha256": "1482caaf79458b5da1505490564efcaabf9c345ca5200702ae8219bef3ac88db",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm64_codegen.h",
+      "bytes": 14789,
+      "sha256": "03679eccc51820bd48ff62f54ad15c4fbfeb2422484e0f767c355533a34b91f7",
+      "upstream_sha256": "03679eccc51820bd48ff62f54ad15c4fbfeb2422484e0f767c355533a34b91f7",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm64_emit.h",
+      "bytes": 116010,
+      "sha256": "3b25756b3b1aaba6f5f3e04ef08ea02ccc4c21ac5a77a4c0dcc5fbecee3a3840",
+      "upstream_sha256": "3b25756b3b1aaba6f5f3e04ef08ea02ccc4c21ac5a77a4c0dcc5fbecee3a3840",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm64_stub.S",
+      "bytes": 35780,
+      "sha256": "cb56afece90270c596ab2fa9ff4151b54b02556b8c2b4685ae76cec61120ca77",
+      "upstream_sha256": "cb56afece90270c596ab2fa9ff4151b54b02556b8c2b4685ae76cec61120ca77",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm_codegen.h",
+      "bytes": 49750,
+      "sha256": "0cca4d9b71326153b6179c555479d44db824fca50671babdf6ae0369fe6fb35a",
+      "upstream_sha256": "0cca4d9b71326153b6179c555479d44db824fca50671babdf6ae0369fe6fb35a",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm_dpimacros.h",
+      "bytes": 72113,
+      "sha256": "8e829cf13b43f7bf47358dad46affe224c7c2f6c420d535f4added5a2b2802ef",
+      "upstream_sha256": "8e829cf13b43f7bf47358dad46affe224c7c2f6c420d535f4added5a2b2802ef",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm_emit.h",
+      "bytes": 109601,
+      "sha256": "fa01487fb4cbb9c88314de5945b427c28995940d982f4bff025a8fa4eed0e702",
+      "upstream_sha256": "fa01487fb4cbb9c88314de5945b427c28995940d982f4bff025a8fa4eed0e702",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/arm/arm_stub.S",
+      "bytes": 45974,
+      "sha256": "398676f51f4c25127528a324e7b4c948a78f4e52a0b78bced9ee4e7a7a4613d7",
+      "upstream_sha256": "398676f51f4c25127528a324e7b4c948a78f4e52a0b78bced9ee4e7a7a4613d7",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/Makefile",
+      "bytes": 5301,
+      "sha256": "1352938f470137ff2a15118a7dc6c888986320c3e6a15b8500c70f8502fa2833",
+      "upstream_sha256": "1352938f470137ff2a15118a7dc6c888986320c3e6a15b8500c70f8502fa2833",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/README.md",
+      "bytes": 274,
+      "sha256": "0a7dddd8f6fe066f6fe07ce1d81a2a7c5af3ef79d29f146386fa6c6c46d4ad43",
+      "upstream_sha256": "0a7dddd8f6fe066f6fe07ce1d81a2a7c5af3ef79d29f146386fa6c6c46d4ad43",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/open_gba_bios.bin",
+      "bytes": 16384,
+      "sha256": "661a9afb93624f2c5e77d07dab137bd8d23cff79e8639c62fe621b49bb064749",
+      "upstream_sha256": "661a9afb93624f2c5e77d07dab137bd8d23cff79e8639c62fe621b49bb064749",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/core.s",
+      "bytes": 5990,
+      "sha256": "7765a365c3d6d8cee2f456cad6a3b515763d08622f29dddee8183681baf1d9ee",
+      "upstream_sha256": "7765a365c3d6d8cee2f456cad6a3b515763d08622f29dddee8183681baf1d9ee",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/divide.s",
+      "bytes": 2116,
+      "sha256": "b2d74b43089ce05721539e630654070b3c1bdb0711df25dcc12f5585c65c5a90",
+      "upstream_sha256": "b2d74b43089ce05721539e630654070b3c1bdb0711df25dcc12f5585c65c5a90",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/helper.arm.c",
+      "bytes": 1116,
+      "sha256": "f3e56eeddaf8a2241e01c352d6847948a20532179b689062f4367f41d11dd699",
+      "upstream_sha256": "f3e56eeddaf8a2241e01c352d6847948a20532179b689062f4367f41d11dd699",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/logo.c",
+      "bytes": 2145,
+      "sha256": "a3cb9c958bcf7c8849937be8ec12a4966319460fbc2b32075e1921f4ca8af15f",
+      "upstream_sha256": "a3cb9c958bcf7c8849937be8ec12a4966319460fbc2b32075e1921f4ca8af15f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/logo_data.c",
+      "bytes": 9116,
+      "sha256": "0e1a6387d61ed78a03f2445c95a701e5c2720e30cc6ca74dbbbe8425cf5c4478",
+      "upstream_sha256": "0e1a6387d61ed78a03f2445c95a701e5c2720e30cc6ca74dbbbe8425cf5c4478",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/logo_data.h",
+      "bytes": 882,
+      "sha256": "cc2e1cc1c405182e1fc500743f931c8e9be4fd823a84332e10d3f6cd0bd15992",
+      "upstream_sha256": "cc2e1cc1c405182e1fc500743f931c8e9be4fd823a84332e10d3f6cd0bd15992",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/reset.s",
+      "bytes": 1720,
+      "sha256": "280671e7d8a6a6aab5d01514f6912219b406dc7b783767c24fe7d1124193cd83",
+      "upstream_sha256": "280671e7d8a6a6aab5d01514f6912219b406dc7b783767c24fe7d1124193cd83",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios/source/softwareinterrupts.c",
+      "bytes": 48545,
+      "sha256": "16af46bb14f8b5bb8d15cff44127318df337677d976df9c010c0a5f91f7531f8",
+      "upstream_sha256": "16af46bb14f8b5bb8d15cff44127318df337677d976df9c010c0a5f91f7531f8",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/bios_data.S",
+      "bytes": 224,
+      "sha256": "6ea07b40f0b7cb79eeb1a892eec2f6bb4512266d591cea0dcd30ca5908783108",
+      "upstream_sha256": "6ea07b40f0b7cb79eeb1a892eec2f6bb4512266d591cea0dcd30ca5908783108",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cheats.c",
+      "bytes": 8073,
+      "sha256": "72bc98bd0966fe5542af59f943ca35be310959ba2387573ecbff9e4d3414f227",
+      "upstream_sha256": "72bc98bd0966fe5542af59f943ca35be310959ba2387573ecbff9e4d3414f227",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cheats.h",
+      "bytes": 1234,
+      "sha256": "b969fb68f1142cc74d555a89e1467e4c5e464dc812e23e23d7fb48671180d43e",
+      "upstream_sha256": "b969fb68f1142cc74d555a89e1467e4c5e464dc812e23e23d7fb48671180d43e",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/common.h",
+      "bytes": 7115,
+      "sha256": "a8955f3a1c19c9279c3fa3c4cddef8ad9b18f0a428e953db28dbe5de88f9b872",
+      "upstream_sha256": "fc49ffe8ff082ea9042defa71ec54256bab745bcf9d9606a66ebbfcb71d742de",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/control",
+      "bytes": 204,
+      "sha256": "83be7d73c2638031efc9ad267e761597cf75e241e6f9c97fb45dd6f1a0392b50",
+      "upstream_sha256": "83be7d73c2638031efc9ad267e761597cf75e241e6f9c97fb45dd6f1a0392b50",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cpu.cc",
+      "bytes": 163655,
+      "sha256": "8e9f16346f9bb393dcb1c7dd01a231b114fbc5f989901f19f72633d508707b28",
+      "upstream_sha256": "8e9f16346f9bb393dcb1c7dd01a231b114fbc5f989901f19f72633d508707b28",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cpu.h",
+      "bytes": 5673,
+      "sha256": "d5a8dce28d45f54394c0cfca6fef8d6f2abf5323a7dfb25ef798c663b027b0cf",
+      "upstream_sha256": "d5a8dce28d45f54394c0cfca6fef8d6f2abf5323a7dfb25ef798c663b027b0cf",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cpu_instrument.h",
+      "bytes": 4578,
+      "sha256": "a21693bf431bf84d6175008af7ab45ee57bc8c0decc54106ae208cc4a7ec3889",
+      "upstream_sha256": "a21693bf431bf84d6175008af7ab45ee57bc8c0decc54106ae208cc4a7ec3889",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/cpu_threaded.c",
+      "bytes": 236481,
+      "sha256": "6e0e2678ee71f078f59ec5de3949d3d09e31b3ba0c1339c8194007d8d8fe45c2",
+      "upstream_sha256": "75dcaa65b8f1c7478ec280cd6491efd77d86dccb1281b1f0e8cd12c356792cbc",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/gba_cc_lut.c",
+      "bytes": 268752,
+      "sha256": "e534b19655ba91a73661a75dbf01d0cc9cedd7398e34b96a078596d44dc8fd38",
+      "upstream_sha256": "e534b19655ba91a73661a75dbf01d0cc9cedd7398e34b96a078596d44dc8fd38",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/gba_cc_lut.h",
+      "bytes": 122,
+      "sha256": "6fce2b0c55ebba5999635410cfd61882dd402e41615e38931031449b7e737402",
+      "upstream_sha256": "6fce2b0c55ebba5999635410cfd61882dd402e41615e38931031449b7e737402",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/gba_memory.c",
+      "bytes": 132386,
+      "sha256": "2110a9803ca0d1d0046277880556fda6e5e7527f32318b25742b662266177915",
+      "upstream_sha256": "52df9b81942abf230ec604cff50a16b88fb5be38b57b2f574d376d0cdcd89361",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/gba_memory.h",
+      "bytes": 11476,
+      "sha256": "13bea5c9a153ca687fd59435940c7566832ae6e4f1c6519d1c03263456e29d15",
+      "upstream_sha256": "ac52197f0cf0b7343053e6c832d6bb6a7ae20c49404f4b5efec7b9aae026f68b",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/gba_over.h",
+      "bytes": 87593,
+      "sha256": "294354c6851cff13983c115ac94f92820506b645327e2944ab30bd691d5dde37",
+      "upstream_sha256": "294354c6851cff13983c115ac94f92820506b645327e2944ab30bd691d5dde37",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/gbp.c",
+      "bytes": 2975,
+      "sha256": "224adc0f41f702af8628a0772efc4db6edc8d15ff1c12b392963833499b2d4fc",
+      "upstream_sha256": "224adc0f41f702af8628a0772efc4db6edc8d15ff1c12b392963833499b2d4fc",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/gpsp_config.h",
+      "bytes": 1157,
+      "sha256": "ecf41dfc1adb98ba1a15172b263e3fc1b0282041a09ec20e4d3127427ddd4589",
+      "upstream_sha256": "ecf41dfc1adb98ba1a15172b263e3fc1b0282041a09ec20e4d3127427ddd4589",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/input.c",
+      "bytes": 6198,
+      "sha256": "cfc3a77fe7d1e38bc5acd5116162dabcaa1cefaa3454b215ff620301cc921a65",
+      "upstream_sha256": "cfc3a77fe7d1e38bc5acd5116162dabcaa1cefaa3454b215ff620301cc921a65",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/input.h",
+      "bytes": 2440,
+      "sha256": "d6b3f999fb8f2e01b5d8bb8caa4cb9054d3b61538ec308e4d025974b738cc001",
+      "upstream_sha256": "d6b3f999fb8f2e01b5d8bb8caa4cb9054d3b61538ec308e4d025974b738cc001",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/jni/Android.mk",
+      "bytes": 1329,
+      "sha256": "5e6b9a6d4e39c6804c56eb4ace8fafe2a0f507e84fad1b2ae1717509df411b2f",
+      "upstream_sha256": "5e6b9a6d4e39c6804c56eb4ace8fafe2a0f507e84fad1b2ae1717509df411b2f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/jni/Application.mk",
+      "bytes": 44,
+      "sha256": "5fe1a93a908f0ee8a7be93748bb463cd2677339e34adaf4e78eac48627265fe1",
+      "upstream_sha256": "5fe1a93a908f0ee8a7be93748bb463cd2677339e34adaf4e78eac48627265fe1",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/compat/compat_posix_string.c",
+      "bytes": 2701,
+      "sha256": "963b449b75d03c034c14132dd39c65a548969eb095ee7fa950ecab379d62bd48",
+      "upstream_sha256": "963b449b75d03c034c14132dd39c65a548969eb095ee7fa950ecab379d62bd48",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/compat/compat_strcasestr.c",
+      "bytes": 2145,
+      "sha256": "d9619a2130ff80ea203eae522ad8bbf3f17f0b3b66db62c244be577aecc904b3",
+      "upstream_sha256": "d9619a2130ff80ea203eae522ad8bbf3f17f0b3b66db62c244be577aecc904b3",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/compat/compat_strl.c",
+      "bytes": 2046,
+      "sha256": "48d190961f5a9f427890b511fd139d17d711e85f785e0f7b2bbea78de38d863a",
+      "upstream_sha256": "48d190961f5a9f427890b511fd139d17d711e85f785e0f7b2bbea78de38d863a",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/compat/fopen_utf8.c",
+      "bytes": 2300,
+      "sha256": "d284e86e7a1067c93279a6440bb0edbb71d3e9753e02a70cc07198c95078f440",
+      "upstream_sha256": "d284e86e7a1067c93279a6440bb0edbb71d3e9753e02a70cc07198c95078f440",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/encodings/encoding_utf.c",
+      "bytes": 12337,
+      "sha256": "f3cbcd2245801dd90e75bf46b30d9f97ca7b7f07a564d7e985b127f09ecab5cd",
+      "upstream_sha256": "f3cbcd2245801dd90e75bf46b30d9f97ca7b7f07a564d7e985b127f09ecab5cd",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/file/file_path.c",
+      "bytes": 37903,
+      "sha256": "fe1c01a29da24639257ae9a269c14a1ba9be71ed247c6c82eee59026b6091f86",
+      "upstream_sha256": "752638ee3eed8ea0e34c327713eeacbcf5409d43490979b2eebc3012fb82b3df",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/libretro/libretro-common/file/file_path_io.c",
+      "bytes": 4123,
+      "sha256": "317e532fe7de6506dad43f4fa687472397108ae9f40bf86be13428627c28c816",
+      "upstream_sha256": "317e532fe7de6506dad43f4fa687472397108ae9f40bf86be13428627c28c816",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/boolean.h",
+      "bytes": 1723,
+      "sha256": "9ae2871b702c3c7d89b5e0e40de28895e72bd0177e1d6da32cde6f59e46bb36e",
+      "upstream_sha256": "9ae2871b702c3c7d89b5e0e40de28895e72bd0177e1d6da32cde6f59e46bb36e",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/fopen_utf8.h",
+      "bytes": 1781,
+      "sha256": "c452f1cc0c33d9476b32a3a35ca72fbd4b447b3764b3da0ed7b27815c522b28a",
+      "upstream_sha256": "c452f1cc0c33d9476b32a3a35ca72fbd4b447b3764b3da0ed7b27815c522b28a",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/msvc/stdint.h",
+      "bytes": 7823,
+      "sha256": "5d5bd08fd56d572446ba34fdf05dac0d66f13f0f3945dd66199ea200dc06736f",
+      "upstream_sha256": "5d5bd08fd56d572446ba34fdf05dac0d66f13f0f3945dd66199ea200dc06736f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/msvc.h",
+      "bytes": 4040,
+      "sha256": "94f9fae7c9d507a9b4a88ffb8236279ca0fecd6933164b7e77a071010b1170c8",
+      "upstream_sha256": "94f9fae7c9d507a9b4a88ffb8236279ca0fecd6933164b7e77a071010b1170c8",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/posix_string.h",
+      "bytes": 2154,
+      "sha256": "9e50ba653d0a72598c1b32bf90eddc113dedfe0ef660cd18284d435c461dabd3",
+      "upstream_sha256": "9e50ba653d0a72598c1b32bf90eddc113dedfe0ef660cd18284d435c461dabd3",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/strcasestr.h",
+      "bytes": 1916,
+      "sha256": "9f866c7cf5c72965497ae2f721040109211f90271ea3e2a6e7a44de8e757a728",
+      "upstream_sha256": "9f866c7cf5c72965497ae2f721040109211f90271ea3e2a6e7a44de8e757a728",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/compat/strl.h",
+      "bytes": 2136,
+      "sha256": "e4ed9641ccb973442e5f521ebd7ee58a5a4474b28b91870406aca6e5e7dae9d5",
+      "upstream_sha256": "e4ed9641ccb973442e5f521ebd7ee58a5a4474b28b91870406aca6e5e7dae9d5",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/encodings/utf.h",
+      "bytes": 3592,
+      "sha256": "16aaf2b941ee26797c68126e4920a37fcff8f76d7baf0f24a0c9c13dd99da326",
+      "upstream_sha256": "16aaf2b941ee26797c68126e4920a37fcff8f76d7baf0f24a0c9c13dd99da326",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/file/file_path.h",
+      "bytes": 19375,
+      "sha256": "b563ac622059a402b4f4e7154be2404c08f49135bcba406e572a9861d6f1b23c",
+      "upstream_sha256": "b563ac622059a402b4f4e7154be2404c08f49135bcba406e572a9861d6f1b23c",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/libretro.h",
+      "bytes": 236317,
+      "sha256": "8ea85af3e53f89fad4c0b8ad3b3d135c5eade0054e16d77d17a107540f23ec2d",
+      "upstream_sha256": "8ea85af3e53f89fad4c0b8ad3b3d135c5eade0054e16d77d17a107540f23ec2d",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/retro_assert.h",
+      "bytes": 1678,
+      "sha256": "7d20fd476baf4e355f3f2dea4cc7130e44e9836388473adaa31ed8d0c39290a2",
+      "upstream_sha256": "7d20fd476baf4e355f3f2dea4cc7130e44e9836388473adaa31ed8d0c39290a2",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/retro_common_api.h",
+      "bytes": 4736,
+      "sha256": "4963d063a6a8a945abdc16e8d0d7ebed006e66fc5424aaa09c88e87be5dd9dc9",
+      "upstream_sha256": "4963d063a6a8a945abdc16e8d0d7ebed006e66fc5424aaa09c88e87be5dd9dc9",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/retro_environment.h",
+      "bytes": 3894,
+      "sha256": "1ad60566c8356a12e51a52c542e85535bdd46baeaeae7c40460efac59e56a084",
+      "upstream_sha256": "1ad60566c8356a12e51a52c542e85535bdd46baeaeae7c40460efac59e56a084",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/retro_inline.h",
+      "bytes": 1712,
+      "sha256": "432f72c1efb8f71410feb915c96a188c9f41aff3818cefb745d8222bc31067b1",
+      "upstream_sha256": "432f72c1efb8f71410feb915c96a188c9f41aff3818cefb745d8222bc31067b1",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/retro_miscellaneous.h",
+      "bytes": 6514,
+      "sha256": "b5353c56763788e1638536aec8c9acbb863ec978b47b405832fbff856fadf64e",
+      "upstream_sha256": "b5353c56763788e1638536aec8c9acbb863ec978b47b405832fbff856fadf64e",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/streams/file_stream.h",
+      "bytes": 4508,
+      "sha256": "9314a608be9cddc61fdc3934ce1420996adbfbbc5100b9e837ff1e57978c0959",
+      "upstream_sha256": "9314a608be9cddc61fdc3934ce1420996adbfbbc5100b9e837ff1e57978c0959",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/string/stdstring.h",
+      "bytes": 12225,
+      "sha256": "6ce83d7b65c3ac9b4c2a76bd4e7f6440f508a78cd9ae1c15347832c36a9b1c5a",
+      "upstream_sha256": "6ce83d7b65c3ac9b4c2a76bd4e7f6440f508a78cd9ae1c15347832c36a9b1c5a",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/time/rtime.h",
+      "bytes": 1910,
+      "sha256": "718a13b92f91e17761dc96c01983c168f08e3b72aeb6dd647caec19efff936f3",
+      "upstream_sha256": "718a13b92f91e17761dc96c01983c168f08e3b72aeb6dd647caec19efff936f3",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/vfs/vfs.h",
+      "bytes": 3180,
+      "sha256": "e6ef607bc97ac1c8354abd765ead3acfdc105420a4cb6c20cf231c224bfdbb0c",
+      "upstream_sha256": "e6ef607bc97ac1c8354abd765ead3acfdc105420a4cb6c20cf231c224bfdbb0c",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/include/vfs/vfs_implementation.h",
+      "bytes": 3340,
+      "sha256": "708b49b9d7c0c148173385be8be4dcbbcba8e4934ac17d74ee77b7ac1ed13e0d",
+      "upstream_sha256": "708b49b9d7c0c148173385be8be4dcbbcba8e4934ac17d74ee77b7ac1ed13e0d",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/streams/file_stream.c",
+      "bytes": 16753,
+      "sha256": "dca83f2726532113c860d36723fe47ec47a786cf8645e17d9b3234252ceafdc1",
+      "upstream_sha256": "dca83f2726532113c860d36723fe47ec47a786cf8645e17d9b3234252ceafdc1",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/streams/file_stream_transforms.c",
+      "bytes": 4871,
+      "sha256": "1462e0659e7a4550f43492b0ab85a65fffe5488894875a5630cadba161fa2191",
+      "upstream_sha256": "1462e0659e7a4550f43492b0ab85a65fffe5488894875a5630cadba161fa2191",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/string/stdstring.c",
+      "bytes": 21094,
+      "sha256": "23ba802984036f7fd8efa4d3f379313c1f8158e169919842274c9478347ac645",
+      "upstream_sha256": "23ba802984036f7fd8efa4d3f379313c1f8158e169919842274c9478347ac645",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/time/rtime.c",
+      "bytes": 2446,
+      "sha256": "fbcdbda3391536a5167d83cf87e431c66dd567209ed0e7fcca4f0b0603da9506",
+      "upstream_sha256": "fbcdbda3391536a5167d83cf87e431c66dd567209ed0e7fcca4f0b0603da9506",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro-common/vfs/vfs_implementation.c",
+      "bytes": 31730,
+      "sha256": "21eb575af39c85354a5c336c7a659ce40d248f9f5601ca1b31097536c456e58b",
+      "upstream_sha256": "e0c4fc599c0900bf4285a7454512815c625ba2587c82beae9139d63a22a1ca33",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/libretro/libretro.c",
+      "bytes": 46691,
+      "sha256": "8c38583e257779dd95388463163c958a839da0588c9c18e94c931138aff38fd7",
+      "upstream_sha256": "1ccbab641bfd8ad94d147604aa1ef01dea5217ce289ea886e302f3d12f4c2ea7",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/libretro/libretro_core_options.h",
+      "bytes": 17268,
+      "sha256": "a8348921d16a73190ceee425a00373a3495fc17638477635f6ceb3c853a9b4f8",
+      "upstream_sha256": "a8348921d16a73190ceee425a00373a3495fc17638477635f6ceb3c853a9b4f8",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/libretro/libretro_core_options_intl.h",
+      "bytes": 1888,
+      "sha256": "571f3db02c54860c00cc15eb1cd8990dee62ec634821de6c9cb9795624aec47e",
+      "upstream_sha256": "571f3db02c54860c00cc15eb1cd8990dee62ec634821de6c9cb9795624aec47e",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/link.T",
+      "bytes": 40,
+      "sha256": "20dbf7c9e56798c33a042d5d535fa55435e1036fa8dec8210f08b62dc535ae0e",
+      "upstream_sha256": "20dbf7c9e56798c33a042d5d535fa55435e1036fa8dec8210f08b62dc535ae0e",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/main.c",
+      "bytes": 13836,
+      "sha256": "4eabbabde208830d06d6b424cd039b28d127f497577c921534d8441aaf4e26f6",
+      "upstream_sha256": "6ab5fc04d94aeead64afd1937d22a0d39c4f1722a0f9fa1fbf1ec954cc917237",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/main.h",
+      "bytes": 2800,
+      "sha256": "93b15307e5a862207e05abc99de0741d8b8044725e6ce4374f9873462050da33",
+      "upstream_sha256": "121e5cc8c47f0d530adaf42c013c6b953546f934e1914abfa1e0933a159c7fa0",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/memmap.c",
+      "bytes": 4624,
+      "sha256": "3f6dd7206900db04f78471e805ff0439cbc6213f521bb8a24b7ede39ac60d4b9",
+      "upstream_sha256": "3f6dd7206900db04f78471e805ff0439cbc6213f521bb8a24b7ede39ac60d4b9",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/memmap.h",
+      "bytes": 1430,
+      "sha256": "54c83988f549987703d90392889a67f644008aa0874cc43e532bb08d27f17840",
+      "upstream_sha256": "1f072c6e89771965487da3cda2abcaffe2a5bdf93abe01eea6cfda9c88ec248f",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/mips/mips_codegen.h",
+      "bytes": 17997,
+      "sha256": "2aeb5bdcf7f8b911e6f8f27ce712b7affe9c037833b0f60a1351c0a1ea68407f",
+      "upstream_sha256": "2aeb5bdcf7f8b911e6f8f27ce712b7affe9c037833b0f60a1351c0a1ea68407f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/mips/mips_emit.h",
+      "bytes": 158107,
+      "sha256": "9457d0dafb928d03fb0a745fa1b57a2b6f04c94077490e54a43b6ede032edc0c",
+      "upstream_sha256": "9457d0dafb928d03fb0a745fa1b57a2b6f04c94077490e54a43b6ede032edc0c",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/mips/mips_stub.S",
+      "bytes": 18583,
+      "sha256": "ca7bced6718af06c9ffa7642576cfa85c48b01a649e59ef50b0ba2928e20e38b",
+      "upstream_sha256": "ca7bced6718af06c9ffa7642576cfa85c48b01a649e59ef50b0ba2928e20e38b",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/original_readme.txt",
+      "bytes": 39544,
+      "sha256": "8ac0d285f9d296f832036ad72bf0a4b94deee75f4035a0074f647a734fac2071",
+      "upstream_sha256": "8ac0d285f9d296f832036ad72bf0a4b94deee75f4035a0074f647a734fac2071",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/retro_inline.h",
+      "bytes": 1712,
+      "sha256": "432f72c1efb8f71410feb915c96a188c9f41aff3818cefb745d8222bc31067b1",
+      "upstream_sha256": "432f72c1efb8f71410feb915c96a188c9f41aff3818cefb745d8222bc31067b1",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/rfu.c",
+      "bytes": 33755,
+      "sha256": "c0ebdc9a9291d0d6fa04f88feb69b88c5c73db8f8cd04c445e5966cd44a65f2d",
+      "upstream_sha256": "c0ebdc9a9291d0d6fa04f88feb69b88c5c73db8f8cd04c445e5966cd44a65f2d",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/savestate.c",
+      "bytes": 5585,
+      "sha256": "3b655d9921aed635eaf39eba75b2fc79527b992b4c0da5ca8b2430539b987f75",
+      "upstream_sha256": "3b655d9921aed635eaf39eba75b2fc79527b992b4c0da5ca8b2430539b987f75",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/savestate.h",
+      "bytes": 4178,
+      "sha256": "aa0fa3d252a320532a5a4a293a1466164c493c25ae06bab1989e8bff2f4d977f",
+      "upstream_sha256": "aa0fa3d252a320532a5a4a293a1466164c493c25ae06bab1989e8bff2f4d977f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/serial.c",
+      "bytes": 8793,
+      "sha256": "ba529d5556f656e8d8bf02faeb46b93646c781e6c20fa931e58babcc69013d39",
+      "upstream_sha256": "ba529d5556f656e8d8bf02faeb46b93646c781e6c20fa931e58babcc69013d39",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/serial.h",
+      "bytes": 2361,
+      "sha256": "d08f6969f7e70a474f5d3a5b3e1fa49b664aadc65e51dcb614a8eb5389c2d521",
+      "upstream_sha256": "d08f6969f7e70a474f5d3a5b3e1fa49b664aadc65e51dcb614a8eb5389c2d521",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/serial_proto.c",
+      "bytes": 28127,
+      "sha256": "2758e1496a923746fe70fd007928c028c50853a2debcf3909b062b77862ceb71",
+      "upstream_sha256": "2758e1496a923746fe70fd007928c028c50853a2debcf3909b062b77862ceb71",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/sound.c",
+      "bytes": 36829,
+      "sha256": "2ac7a5f43b996ff4c1320c7ef357d2990478e2e490ff171a59fa6d949b376b9c",
+      "upstream_sha256": "8c803800276393c09e473d9b34876efb0598bcde1f26247837f2a21a65c2ed82",
+      "upstream_status": "modified"
+    },
+    {
+      "path": "core/sound.h",
+      "bytes": 5040,
+      "sha256": "c15cf2096ea62cba2ea6508ee6cf3fa7317acaef306ad1163ad8c51c241d34b2",
+      "upstream_sha256": "c15cf2096ea62cba2ea6508ee6cf3fa7317acaef306ad1163ad8c51c241d34b2",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tests/Makefile",
+      "bytes": 772,
+      "sha256": "1db0c2a7c1a2120878998277d585a47482d8e1ac5c994105c184138bc402725c",
+      "upstream_sha256": "1db0c2a7c1a2120878998277d585a47482d8e1ac5c994105c184138bc402725c",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tests/arm64gen.S",
+      "bytes": 3021,
+      "sha256": "02df36d10c8cb7429b54606be702f34df019b8ea644c34b5997f91f4b98f2e70",
+      "upstream_sha256": "02df36d10c8cb7429b54606be702f34df019b8ea644c34b5997f91f4b98f2e70",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tests/arm64gen.c",
+      "bytes": 5590,
+      "sha256": "a4b35692e61f6e198db14adff2f7c1d82705845f8b2ca9c01c4828276af48dd0",
+      "upstream_sha256": "a4b35692e61f6e198db14adff2f7c1d82705845f8b2ca9c01c4828276af48dd0",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tests/mipsgen.S",
+      "bytes": 2541,
+      "sha256": "3d42435e8c09ad2a9ee6cd1b8bda51b4b874e3aeff83bc212e3d306b4e8d3ef8",
+      "upstream_sha256": "3d42435e8c09ad2a9ee6cd1b8bda51b4b874e3aeff83bc212e3d306b4e8d3ef8",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tests/mipsgen.c",
+      "bytes": 4330,
+      "sha256": "0c1063c6d5b91a1e1278e290e398b3b3f03ad71291fae189d5a2acfb357c3661",
+      "upstream_sha256": "0c1063c6d5b91a1e1278e290e398b3b3f03ad71291fae189d5a2acfb357c3661",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tools/Makefile",
+      "bytes": 162,
+      "sha256": "1face95950343200857340f3d98ca3ce707e7fe8a167d5a5a750cecd0f539325",
+      "upstream_sha256": "1face95950343200857340f3d98ca3ce707e7fe8a167d5a5a750cecd0f539325",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/tools/generate_cc_lut.c",
+      "bytes": 4057,
+      "sha256": "74b2a1966e484156196eaca19a78c5153fb8a5072bdcf3468b09ca2db387e08f",
+      "upstream_sha256": "74b2a1966e484156196eaca19a78c5153fb8a5072bdcf3468b09ca2db387e08f",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/video.cc",
+      "bytes": 87923,
+      "sha256": "8ff15c947920769f742cdc9e1dbc34b8ddd039ea15c97c0b5716617959954a58",
+      "upstream_sha256": "8ff15c947920769f742cdc9e1dbc34b8ddd039ea15c97c0b5716617959954a58",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/video.h",
+      "bytes": 997,
+      "sha256": "546bbc73f826a13b30f991451d8c16aa8992142c0ecd53c58641fb45e5c47cbf",
+      "upstream_sha256": "546bbc73f826a13b30f991451d8c16aa8992142c0ecd53c58641fb45e5c47cbf",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/x86/x86_emit.h",
+      "bytes": 141682,
+      "sha256": "aa62ab9fd74bce4646a5eadc2b094a4c7cb20574b15448d3915a2c14328423da",
+      "upstream_sha256": "aa62ab9fd74bce4646a5eadc2b094a4c7cb20574b15448d3915a2c14328423da",
+      "upstream_status": "unchanged"
+    },
+    {
+      "path": "core/x86/x86_stub.S",
+      "bytes": 29824,
+      "sha256": "1112f202aafb90fcf225e4b08fcb486fbd6945f506a5c7732d5aeb7ba370ccaa",
+      "upstream_sha256": "1112f202aafb90fcf225e4b08fcb486fbd6945f506a5c7732d5aeb7ba370ccaa",
+      "upstream_status": "unchanged"
+    }
+  ]
+}
